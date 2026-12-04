@@ -230,3 +230,22 @@ body.bx-detail.sns-page .intro .problem{color:#fff}
 body.bx-detail.sns-page .eyeline{color:#fde68a}
 body.bx-detail.sns-page .intro .notes{color:#dbeafe}
 body.bx-detail.sns-page .notes{color:#47617e}
+
+/* ===== 2026-12-04 bright theme round 3: hero links, SCS band, security hero ===== */
+body.bx-detail .hero .textlink{color:#ffffff;border-bottom-color:rgba(255,255,255,.6)}
+body.bx-detail .hero .more{color:#ffffff}
+body.bx-detail .hero .photo-note{color:#dbeafe}
+body.bx-detail .hero-photo .photo-note{color:#dbeafe}
+body.bx-detail .scs-2026-update{background:linear-gradient(155deg,#0284c7 0%,#2563eb 34%,#6d28d9 66%,#a21caf 100%)!important;color:#fff!important;border-top:0;border-bottom:0}
+body.bx-detail .scs-2026-update :is(h2,h3,strong){color:#fff}
+body.bx-detail .scs-2026-update :is(p,li){color:#eaf4ff}
+body.bx-detail .scs-2026-update .kicker{color:#fde68a!important}
+body.bx-detail .scs-2026-grid article{background:rgba(255,255,255,.14)!important;border:1px solid rgba(255,255,255,.35)!important;color:#fff!important;box-shadow:none!important}
+body.bx-detail .scs-2026-grid article :is(strong,b){color:#fff}
+body.bx-detail .scs-2026-grid article p{color:#eaf4ff}
+body.bx-detail .sec-hero{background:linear-gradient(155deg,#0284c7 0%,#2563eb 34%,#6d28d9 66%,#a21caf 100%)!important;color:#fff!important}
+body.bx-detail .sec-hero h1{color:#fff;text-shadow:0 6px 30px rgba(2,32,71,.40)}
+body.bx-detail .sec-hero h1 em{background:none;-webkit-text-fill-color:#fde68a;color:#fde68a}
+body.bx-detail .sec-hero-kicker{color:#fff;border-color:rgba(255,255,255,.45)}
+body.bx-detail .sec-hero :is(.sec-hero-sub,.sec-hero-copy){color:#eaf4ff}
+body.bx-detail .sec-section strong[style]{color:#0d1f38!important}
