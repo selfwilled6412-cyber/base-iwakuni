@@ -806,3 +806,10 @@ body:not(.bx-detail) .sec-footer a{color:#93c5fd!important}
 body:not(.bx-detail) .print-doc{background:#fff!important;color:#0d1f38!important}
 body:not(.bx-detail) .print-doc h1,body:not(.bx-detail) .print-doc h2,body:not(.bx-detail) .print-doc h3{color:#0d1f38!important}
 body:not(.bx-detail) .print-doc p,body:not(.bx-detail) .print-doc li,body:not(.bx-detail) .print-doc td{color:#334155!important}
+
+body:not(.bx-detail) .check-page-wrap{background:transparent!important}
+body:not(.bx-detail) .check-doc-area{color:#0d1f38}
+body:not(.bx-detail) .check-doc-area h1,body:not(.bx-detail) .check-doc-area h2,body:not(.bx-detail) .check-doc-area h3{color:#0d1f38!important}
+body:not(.bx-detail) .check-doc-area p,body:not(.bx-detail) .check-doc-area li,body:not(.bx-detail) .check-doc-area td{color:#334155!important}
+body:not(.bx-detail) .doc-meta,body:not(.bx-detail) .check-note{color:#47617e!important}
+body:not(.bx-detail) .check-note{background:#fffbeb}
