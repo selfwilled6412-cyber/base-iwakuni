@@ -2352,3 +2352,9 @@ body:has(.doc-hero) .decide-num{color:rgba(217,119,6,.6)}
 body:has(.doc-hero) .doc-hero .badge-gold{background:rgba(253,230,138,.18);color:#fde68a;border-color:rgba(253,230,138,.45)}
 body:has(.doc-hero) .doc-cta-block :is(h2,h3,h4){color:#fff}
 body:has(.doc-hero) .doc-cta-block :is(p,li){color:#eaf4ff}
+
+/* ===== 2026-12-04 bright theme round 6: inline-styled notes in documents ===== */
+body:has(.doc-hero) .doc-section p[style]{color:#47617e!important}
+body:has(.doc-hero) .doc-section small{color:#47617e}
+body:has(.doc-hero) .subsidy-note{background:#fffbeb;border:1px solid rgba(245,158,11,.45);color:#92400e}
+body:has(.doc-hero) .note{background:#fffbeb;border-color:rgba(245,158,11,.45);color:#92400e}
