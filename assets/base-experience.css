@@ -249,3 +249,20 @@ body.bx-detail .sec-hero h1 em{background:none;-webkit-text-fill-color:#fde68a;c
 body.bx-detail .sec-hero-kicker{color:#fff;border-color:rgba(255,255,255,.45)}
 body.bx-detail .sec-hero :is(.sec-hero-sub,.sec-hero-copy){color:#eaf4ff}
 body.bx-detail .sec-section strong[style]{color:#0d1f38!important}
+
+/* ===== 2026-12-04 bright theme round 5: security page sections ===== */
+body.bx-detail .sec-can-item span{color:#0d1f38!important}
+body.bx-detail .sec-check-text{color:#0d1f38!important}
+body.bx-detail .sec-industry-link{color:#2563eb!important}
+body.bx-detail .sec-section.dark-bg{background:linear-gradient(155deg,#0284c7 0%,#2563eb 34%,#6d28d9 66%,#a21caf 100%)!important;color:#fff!important}
+body.bx-detail .sec-section.dark-bg :is(h2,h3,strong){color:#fff}
+body.bx-detail .sec-section.dark-bg :is(p,li,span,div){color:#eaf4ff}
+body.bx-detail .sec-section.dark-bg .eyebrow{color:#fde68a!important}
+body.bx-detail .sec-section.dark-bg :is(.sec-check-item,.sec-can-item,.sec-industry-card){background:rgba(255,255,255,.12)!important;border-color:rgba(255,255,255,.3)!important}
+body.bx-detail .sec-section.dark-bg .sec-can-item span{color:#fff!important}
+body.bx-detail .sec-section.dark-bg .sec-check-text{color:#fff!important}
+body.bx-detail .sec-section.dark-bg .sec-industry-link{color:#fde68a!important}
+body.bx-detail .sec-section.mid-bg :is(.sec-check-item,.sec-can-item,.sec-industry-card){background:#ffffff!important;border:1px solid #dbeafe!important;box-shadow:0 24px 54px rgba(3,24,64,.08)}
+body.bx-detail .sec-footer{background:#0b1c38!important;color:#c9daf2!important}
+body.bx-detail .sec-footer a{color:#93c5fd!important}
+body.bx-detail .sec-footer :is(p,strong){color:#c9daf2}
