@@ -776,3 +776,33 @@
   .sec-hero-orb-a, .sec-hero-orb-b { animation: none; }
   .sec-hero-kicker::before { animation: none; }
 }
+
+/* ===== 2026-12-04 bright theme for security LP pages (not .bx-detail) ===== */
+body:not(.bx-detail){background:linear-gradient(180deg,#ffffff 0%,#f2f7ff 45%,#faf5ff 100%)!important;color:#0d1f38!important}
+body:not(.bx-detail) .sec-hero{background:linear-gradient(155deg,#0284c7 0%,#2563eb 34%,#6d28d9 66%,#a21caf 100%)!important;color:#fff}
+body:not(.bx-detail) .sec-hero h1{color:#fff!important;text-shadow:0 6px 30px rgba(2,32,71,.40)}
+body:not(.bx-detail) .sec-hero h1 em{color:#fde68a!important;background:none!important;-webkit-text-fill-color:#fde68a}
+body:not(.bx-detail) .sec-hero-kicker{color:#fde68a!important}
+body:not(.bx-detail) .sec-hero-sub,body:not(.bx-detail) .sec-hero-copy{color:#eaf4ff!important}
+body:not(.bx-detail) .sec-industry-page-hero{background:linear-gradient(155deg,#0284c7 0%,#2563eb 34%,#6d28d9 66%,#a21caf 100%)!important;color:#fff}
+body:not(.bx-detail) .sec-industry-page-hero h1,body:not(.bx-detail) .sec-industry-page-hero h2{color:#fff!important;text-shadow:0 6px 30px rgba(2,32,71,.40)}
+body:not(.bx-detail) .sec-industry-page-hero p{color:#eaf4ff!important}
+body:not(.bx-detail) .sec-section{background:transparent!important;color:#0d1f38}
+body:not(.bx-detail) .sec-section h2,body:not(.bx-detail) .sec-section h3,body:not(.bx-detail) .sec-section h4{color:#0d1f38!important}
+body:not(.bx-detail) .sec-section p,body:not(.bx-detail) .sec-section li{color:#47617e}
+body:not(.bx-detail) .sec-section-head p{color:#47617e}
+body:not(.bx-detail) :is(.sec-trouble-card,.sec-six-card,.sec-danger-item,.sec-industry-card,.sec-policy-box,.sec-mini-check-item,.sec-check-item){background:#fff!important;border:1px solid #dbeafe!important;color:#0d1f38!important;box-shadow:0 14px 34px rgba(3,24,64,.10)}
+body:not(.bx-detail) :is(.sec-trouble-card,.sec-six-card,.sec-danger-item,.sec-industry-card,.sec-policy-box,.sec-mini-check-item,.sec-check-item) p{color:#47617e!important}
+body:not(.bx-detail) .sec-kw-tag{background:#eef4ff!important;color:#1d4ed8!important;border-color:#bfdbfe!important}
+body:not(.bx-detail) .sec-six-num{color:#2563eb!important}
+body:not(.bx-detail) .sec-check-text{color:#0d1f38!important}
+body:not(.bx-detail) .sec-industry-link{color:#2563eb!important}
+body:not(.bx-detail) .sec-cta{background:linear-gradient(155deg,#0284c7 0%,#2563eb 34%,#6d28d9 66%,#a21caf 100%)!important;color:#fff}
+body:not(.bx-detail) .sec-cta h2,body:not(.bx-detail) .sec-cta h3{color:#fff!important}
+body:not(.bx-detail) .sec-cta p{color:#eaf4ff!important}
+body:not(.bx-detail) .sec-back-btn{background:#fff!important;color:#0d1f38!important;border:1px solid #dbeafe!important}
+body:not(.bx-detail) .sec-footer{background:#0b1c38!important;color:#c9daf2!important}
+body:not(.bx-detail) .sec-footer a{color:#93c5fd!important}
+body:not(.bx-detail) .print-doc{background:#fff!important;color:#0d1f38!important}
+body:not(.bx-detail) .print-doc h1,body:not(.bx-detail) .print-doc h2,body:not(.bx-detail) .print-doc h3{color:#0d1f38!important}
+body:not(.bx-detail) .print-doc p,body:not(.bx-detail) .print-doc li,body:not(.bx-detail) .print-doc td{color:#334155!important}
