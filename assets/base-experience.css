@@ -271,3 +271,6 @@ body.bx-detail .sec-footer :is(p,strong){color:#c9daf2}
 body.bx-detail .hero{padding-top:48px}
 body.bx-detail.sns-page .intro{padding-top:132px}
 body.bx-detail .sec-footer{padding-bottom:120px}
+
+body.bx-detail.sns-page .last p{color:#334155!important}
+body.bx-detail.sns-page .last h2{color:#0d1f38!important}
