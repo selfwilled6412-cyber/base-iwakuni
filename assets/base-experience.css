@@ -143,3 +143,4 @@ html.motion-frozen{scroll-behavior:auto!important}
 body.bx-detail .step-card > p{color:var(--bx-muted)}
 body.bx-detail .step-card h3{color:var(--bx-ink)}body.bx-detail .lib-card-header h3{color:var(--bx-ink)}
 body.bx-detail .lib-desc{color:var(--bx-muted)}
+body.bx-detail .lib-num{flex:none}
