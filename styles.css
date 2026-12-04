@@ -2308,4 +2308,38 @@ footer span   { color: #9db2c5; }
   z-index: 2;
 }
 
-
+/* ===== 2026-12-04 bright theme: unify documents pages with the new top-page design ===== */
+body:has(.doc-hero) .doc-header{background:rgba(255,255,255,.92);border-bottom:1px solid #d9e6f5}
+body:has(.doc-hero) .doc-brand{color:#0d1f38}
+body:has(.doc-hero) .doc-nav a{color:#0d1f38}
+body:has(.doc-hero) .doc-hero{background:linear-gradient(155deg,#0284c7 0%,#2563eb 34%,#6d28d9 66%,#a21caf 100%);color:#fff}
+body:has(.doc-hero) .doc-hero h1,body:has(.doc-hero) .doc-hero h2{color:#fff;text-shadow:0 6px 30px rgba(2,32,71,.40)}
+body:has(.doc-hero) .doc-hero p{color:#eaf4ff}
+body:has(.doc-hero) .doc-eyebrow{color:#fde68a}
+body:has(.doc-hero) .doc-section{background:transparent}
+body:has(.doc-hero) .doc-h2{color:#0d1f38}
+body:has(.doc-hero) .doc-section p{color:#47617e}
+body:has(.doc-hero) :is(.ai-item,.rpa-item,.think-item,.check-item){background:#ffffff;border:1px solid #dbeafe;color:#0d1f38;box-shadow:0 24px 54px rgba(3,24,64,.10)}
+body:has(.doc-hero) .warn-box{background:#fffbeb;border:1px solid rgba(245,158,11,.45);color:#92400e}
+body:has(.doc-hero) .doc-table th{background:#eef4ff;color:#1d4ed8;border-bottom:1px solid #d9e6f5}
+body:has(.doc-hero) .doc-table td{color:#0d1f38;border-bottom:1px solid #e2e8f0}
+body:has(.doc-hero) .doc-btn-primary{background:linear-gradient(100deg,#0284c7,#2563eb 38%,#7c3aed 72%,#c026d3);color:#ffffff;box-shadow:0 14px 34px rgba(37,99,235,.35)}
+body:has(.doc-hero) .doc-btn-ghost{background:#ffffff;color:#0d1f38;border:1px solid #d9e6f5}
+body:has(.doc-hero) .doc-cta-block{background:linear-gradient(155deg,#0284c7 0%,#2563eb 34%,#6d28d9 66%,#a21caf 100%);border:0;color:#fff}
+body:has(.doc-hero) .doc-cta-block :is(h2,h3){color:#fff}
+body:has(.doc-hero) .doc-cta-block p{color:#eaf4ff}
+body:has(.doc-hero) .doc-footer{color:#47617e;border-top:1px solid #d9e6f5}
+body:has(.doc-hero) .mobile-nav{background:rgba(255,255,255,.97)}
+body:has(.doc-hero) .mobile-nav a{color:#0d1f38}
+body:has(.docs-hero) .header{background:rgba(255,255,255,.92);border-bottom:1px solid #d9e6f5}
+body:has(.docs-hero) .header nav a{color:#0d1f38}
+body:has(.docs-hero) .brand{color:#0d1f38}
+body:has(.docs-hero) .nav-cta{background:linear-gradient(110deg,#04893f,#06c755);border:1px solid rgba(255,255,255,.25);box-shadow:0 12px 28px rgba(6,199,85,.35)}
+body:has(.docs-hero) .docs-hero{background:linear-gradient(155deg,#0284c7 0%,#2563eb 34%,#6d28d9 66%,#a21caf 100%);color:#fff}
+body:has(.docs-hero) .primary{background:linear-gradient(100deg,#0284c7,#2563eb 38%,#7c3aed 72%,#c026d3);color:#ffffff;box-shadow:0 14px 34px rgba(37,99,235,.35)}
+body:has(.docs-hero) .docs-hero .ghost{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.5);color:#fff}
+body:has(.docs-hero) .led-promo-card{background:linear-gradient(155deg,#0284c7 0%,#2563eb 34%,#6d28d9 66%,#a21caf 100%);border:0;color:#fff}
+body:has(.docs-hero) .highlight{background:#eef4ff;border-color:#2563eb;box-shadow:0 24px 54px rgba(3,24,64,.12);color:#0d1f38}
+body:has(.docs-hero) footer{background:#0b1c38}
+body:has(.docs-hero) .mobile-nav{background:rgba(255,255,255,.97)}
+body:has(.docs-hero) .mobile-nav a{color:#0d1f38}
