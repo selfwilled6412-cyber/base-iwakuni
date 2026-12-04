@@ -2343,3 +2343,12 @@ body:has(.docs-hero) .highlight{background:#eef4ff;border-color:#2563eb;box-shad
 body:has(.docs-hero) footer{background:#0b1c38}
 body:has(.docs-hero) .mobile-nav{background:rgba(255,255,255,.97)}
 body:has(.docs-hero) .mobile-nav a{color:#0d1f38}
+
+/* ===== 2026-12-04 bright theme round 4: documents card headings and text ===== */
+body:has(.doc-hero) .doc-section :is(h2,h3,h4){color:#0d1f38}
+body:has(.doc-hero) .doc-section :is(p,li){color:#47617e}
+body:has(.doc-hero) :is(.doc-card,.trouble-card,.decide-item,.print-item,.subsidy-card,.expert-item,.scope-ok,.scope-ng){background:#ffffff;border:1px solid #dbeafe;color:#0d1f38;box-shadow:0 24px 54px rgba(3,24,64,.08)}
+body:has(.doc-hero) .decide-num{color:rgba(217,119,6,.6)}
+body:has(.doc-hero) .doc-hero .badge-gold{background:rgba(253,230,138,.18);color:#fde68a;border-color:rgba(253,230,138,.45)}
+body:has(.doc-hero) .doc-cta-block :is(h2,h3,h4){color:#fff}
+body:has(.doc-hero) .doc-cta-block :is(p,li){color:#eaf4ff}
