@@ -210,3 +210,23 @@ body.bx-detail .hero-photo img{filter:none}
 .bx-handoff{background:linear-gradient(100deg,#0284c7,#2563eb 38%,#7c3aed 72%,#c026d3);color:#ffffff}
 .bx-guide-caption{color:#64748b!important}
 body.bx-detail .lib-card-band{background:#eef4ff;color:#1d4ed8}
+
+/* ===== 2026-12-04 bright theme round 2: variable remap + hero variants ===== */
+body.bx-detail{--bx-ink:#0d1f38;--bx-muted:#47617e;--bx-cyan:#2563eb;--bx-purple:#7c3aed;--bx-line:#d9e6f5}
+body.bx-detail .step-card > p{color:#47617e}
+body.bx-detail .step-card h3{color:#0d1f38}
+body.bx-detail .lib-card-header h3{color:#0d1f38}
+body.bx-detail .lib-desc{color:#47617e}
+body.bx-detail .lib-num{color:#93c5fd}
+body.bx-detail .doc-chip:hover{background:#dbeafe;color:#1d4ed8}
+body.bx-detail .docs-hero{background:linear-gradient(155deg,#0284c7 0%,#2563eb 34%,#6d28d9 66%,#a21caf 100%)!important;color:#fff!important}
+body.bx-detail .docs-hero :is(h1,h2,h3,strong){color:#fff}
+body.bx-detail .docs-hero :is(p,.lead,li){color:#eaf4ff}
+body.bx-detail .doc-chip{background:#eef4ff;color:#1d4ed8;border:1px solid #d9e6f5}
+body.bx-detail.sns-page .intro{background:linear-gradient(155deg,#0284c7 0%,#2563eb 34%,#6d28d9 66%,#a21caf 100%)!important;color:#fff}
+body.bx-detail.sns-page .intro h1{color:#fff;text-shadow:0 6px 30px rgba(2,32,71,.40)}
+body.bx-detail.sns-page .intro p{color:#eaf4ff}
+body.bx-detail.sns-page .intro .problem{color:#fff}
+body.bx-detail.sns-page .eyeline{color:#fde68a}
+body.bx-detail.sns-page .intro .notes{color:#dbeafe}
+body.bx-detail.sns-page .notes{color:#47617e}
