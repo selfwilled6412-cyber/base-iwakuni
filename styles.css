@@ -2358,3 +2358,7 @@ body:has(.doc-hero) .doc-section p[style]{color:#47617e!important}
 body:has(.doc-hero) .doc-section small{color:#47617e}
 body:has(.doc-hero) .subsidy-note{background:#fffbeb;border:1px solid rgba(245,158,11,.45);color:#92400e}
 body:has(.doc-hero) .note{background:#fffbeb;border-color:rgba(245,158,11,.45);color:#92400e}
+
+/* ===== 2026-12-04 bright theme round 7: note-box ===== */
+body:has(.doc-hero) .note-box{background:#fffbeb;border:1px solid rgba(245,158,11,.45);color:#92400e}
+body:has(.doc-hero) .note-box strong{color:#92400e}
