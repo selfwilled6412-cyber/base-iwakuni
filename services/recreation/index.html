@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
-<meta name="description" content="高齢者施設向け、スタッフが進行できるブラウザ型レクリエーションの企画・体験ページ。ビンゴとクイズを登録不要で体験。株式会社BASE。">
+<meta name="description" content="高齢者施設向け、スタッフが進行できるブラウザ型レクリエーションの企画・体験ページ。ビンゴ、○×クイズ、ことば探しを登録不要で体験。株式会社BASE。">
 <title>BASE レクゲーム｜高齢者施設向けブラウザ型レクリエーション（準備中）</title>
 <style>
 :root{--ink:#10233e;--muted:#425773;--line:#d7e4f3;--blue:#1d4ed8;--navy:#102e70;--violet:#6d28d9;--cyan:#0369a1;--grad:linear-gradient(125deg,#087ab5,#234ac6 52%,#6d28d9);--bg:#f5f8fe;--white:#fff}
@@ -19,6 +19,27 @@ main section:not(.hero){padding:74px 0}.section-head{max-width:820px;margin-bott
 @media(max-width:800px){.hero-grid,.consult .wrap{grid-template-columns:1fr}.hero{padding:40px 0}.device{max-width:540px}.grid{grid-template-columns:1fr 1fr}.navlinks{gap:10px}.navlinks a:not(.contact-nav){display:none}.board{grid-template-columns:repeat(10,1fr)}main section:not(.hero){padding:53px 0}}
 @media(max-width:530px){.wrap{width:min(100% - 30px,1080px)}.nav{min-height:62px;gap:5px}.brand{gap:7px}.brand b{font-size:20px}.brand span{font-size:12px}.navlinks{gap:0}.contact-nav{font-size:12px;padding:7px 9px}.hero h1{font-size:30px}.hero .lead{font-size:16px}.grid{grid-template-columns:1fr}.card{padding:21px}.device{border-width:6px;padding:15px}.device .num{font-size:58px}.device-controls{font-size:13px}.demo-head,.game-panel{padding:15px}.mode-control{padding:15px 15px 0}.mode-control button{padding:9px 15px}.game-actions .button{flex:1 1 120px;font-size:14px}.game-actions .primary{flex-basis:100%}.board{grid-template-columns:repeat(10,1fr);gap:3px}.ball{font-size:12px;min-height:30px}.demo-foot{padding:14px 15px}.cta .button{flex:1 1 140px}.consult-box{padding:21px}.quiz-options button{font-size:27px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* BASE独自のことば探し。既存2ゲームの表示規則を変更しない。 */
+.word-display{min-height:180px;background:#f1f7fd;gap:10px}
+.word-question{font-size:clamp(25px,4.2vw,48px);line-height:1.42;font-weight:900;color:#102e70;overflow-wrap:anywhere}
+.word-level{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 15px}
+.word-level button{min-width:110px;min-height:48px;padding:8px 12px;border-radius:10px;border:2px solid #c5d6ea;background:white;color:#14366c;font-weight:850}
+.word-level button[aria-pressed=true]{background:#153f9f;color:white;border-color:#153f9f}
+.word-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0}
+.word-options button{padding:13px 10px;min-height:80px;white-space:normal;overflow-wrap:anywhere;line-height:1.4;border:3px solid #b1c6e3;border-radius:15px;background:#fff;color:#173458;font-size:clamp(23px,3.2vw,38px);font-weight:900}
+.word-options button:disabled{opacity:1;cursor:default;color:#344e74;background:#edf2f8}
+.word-options button.word-correct{color:#fff;background:#175d3b;border-color:#175d3b}
+.word-options button.word-chosen-incorrect{background:#e8edf5;border:3px dashed #556b89;color:#152e51}
+.word-options[hidden]{display:none}
+.word-feedback{min-height:76px;margin:8px 0;padding:15px 17px;border-radius:12px;border:2px solid #d4e3f5;background:#f5f9ff;color:#173458;font-weight:800;font-size:clamp(19px,2.6vw,28px);line-height:1.5;text-align:center;overflow-wrap:anywhere}
+.word-help{margin:8px 0;font-size:15px;color:#314e71}
+#word .word-controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+#word .word-controls .button{min-width:0;min-height:54px}
+.demo-shell:fullscreen #word .word-question{font-size:clamp(37px,5.8vw,75px)}
+.demo-shell:fullscreen #word .word-options button{font-size:clamp(35px,5vw,65px);min-height:108px}
+.demo-shell:fullscreen #word .word-feedback{font-size:clamp(24px,3.5vw,46px)}
+@media(max-width:530px){.mode-control{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.mode-control button{padding:8px 3px;font-size:14px;min-width:0;white-space:normal;overflow-wrap:anywhere}.word-display{scroll-margin-top:80px;padding:16px 12px;min-height:150px}.word-options{gap:8px}.word-options button{font-size:clamp(19px,5.8vw,25px);min-height:70px;padding:9px 7px}.word-level{gap:6px}.word-level button{min-width:86px}.word-feedback{font-size:18px}.word-help{font-size:14px}#word .word-controls{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}#word .word-controls #word-next{grid-column:1/-1;grid-row:1}}
 </style>
 </head>
 <body>
@@ -31,14 +52,14 @@ main section:not(.hero){padding:74px 0}.section-head{max-width:820px;margin-bott
 
 <section id="features"><div class="wrap"><div class="section-head"><p class="eyebrow">DESIGNED FOR FACILITIES</p><h2>施設のスタッフが進行できる、<br>シンプルなレクリエーション</h2><p>集団で楽しむ時間と、準備・進行のしやすさを大切にします。</p></div><div class="grid">
 <div class="card"><div class="n">01</div><h3>大きな画面で楽しむ</h3><p>文字や数字を大きく表示。テレビなどに映してスタッフが操作する使い方を想定しています。</p></div>
-<div class="card"><div class="n">02</div><h3>迷わず進行できる</h3><p>ビンゴでは抽選、取消、リセット。○×クイズは答え合わせをしてから次の問題へ。時間制限なしでゆっくり進められます。</p></div>
+<div class="card"><div class="n">02</div><h3>迷わず進行できる</h3><p>ビンゴは抽選・取消、○×クイズとことば探しは答え合わせをしてから次の問題へ。時間制限なしでゆっくり進められます。</p></div>
 <div class="card"><div class="n">03</div><h3>オンラインで試用を相談</h3><p>施設や販売パートナーとの資料・試用・共同企画のご相談はオンラインを基本とします。</p></div>
 </div><p class="status-note">スマートフォンやPCで試せる独立したデモです。施設の通信・機材・利用者への適合は導入前に確認します。医療・介護上の効果や認知機能の改善を保証するものではありません。</p></div></section>
 
-<section class="demo-section" id="demo"><div class="wrap"><div class="section-head"><p class="eyebrow">TRY THE DEMO</p><h2>実際に操作してみてください</h2><p>スタッフが画面を操作するイメージの体験版です。二つのゲームを切り替えられます。</p></div>
+<section class="demo-section" id="demo"><div class="wrap"><div class="section-head"><p class="eyebrow">TRY THE DEMO</p><h2>実際に操作してみてください</h2><p>スタッフが画面を操作するイメージの体験版です。三つのゲームを切り替えられます。ことば探しは、声で答えたあとスタッフが操作して進めても楽しめます。</p></div>
 <div class="demo-shell" id="demo-shell">
 <div class="demo-head"><div><h3>BASE レクゲーム｜体験版</h3><p>無音・登録不要・端末内で動作</p></div><button class="button secondary screen-only" id="full" type="button" hidden>大画面表示にする</button></div>
-<div class="mode-control" role="tablist" aria-label="ゲーム選択"><button role="tab" type="button" id="tab-bingo" aria-controls="bingo" aria-selected="true">数字ビンゴ</button><button role="tab" type="button" id="tab-quiz" aria-controls="quiz" aria-selected="false" tabindex="-1">○×クイズ</button></div>
+<div class="mode-control" role="tablist" aria-label="ゲーム選択"><button role="tab" type="button" id="tab-bingo" aria-controls="bingo" aria-selected="true">数字ビンゴ</button><button role="tab" type="button" id="tab-quiz" aria-controls="quiz" aria-selected="false" tabindex="-1">○×クイズ</button><button role="tab" type="button" id="tab-word" aria-controls="word" aria-selected="false" tabindex="-1">ことば探し</button></div>
 <div class="game-panel" role="tabpanel" aria-labelledby="tab-bingo" id="bingo">
 <div class="game-display"><div class="label">出た数字</div><div class="number" id="drawn-number" aria-live="polite">—</div><div class="counter" id="draw-count" aria-live="polite">0 / 75</div></div>
 <div class="game-actions"><button type="button" class="button primary" id="draw">次の数字を出す</button><button type="button" class="button secondary" id="undo" disabled>1つ戻す</button><button type="button" class="button secondary" id="reset" disabled>リセット</button></div>
@@ -49,6 +70,14 @@ main section:not(.hero){padding:74px 0}.section-head{max-width:820px;margin-bott
 <div class="quiz-options"><button type="button" id="yes" aria-label="○ 正しい">○</button><button type="button" id="no" aria-label="× 間違い">×</button></div>
 <div class="answer" id="answer" aria-live="polite">○ または × を選んでください。</div>
 <div class="game-actions"><button type="button" class="button primary" id="next" disabled>次の問題へ</button><button class="button secondary" id="quiz-reset" type="button">最初から</button></div>
+</div>
+<div class="game-panel" role="tabpanel" aria-labelledby="tab-word" id="word" hidden>
+<div class="word-level" role="group" aria-label="ことば探し 難しさ"><strong>難しさ</strong><button type="button" id="word-easy" aria-pressed="true">やさしい</button><button type="button" id="word-challenge" aria-pressed="false">じっくり</button></div>
+<p class="word-help">1問ずつ、四つのことばから選びましょう。声で答えてもOK。スタッフが答えを表示できます。難しさを変えると最初の問題から始まります。時間制限・個人の採点はありません。</p>
+<div class="game-display word-display"><div class="label" id="word-count">第1問 / 6</div><div class="word-question" id="word-question" tabindex="-1" aria-describedby="word-count"></div></div>
+<div class="word-options" id="word-options" role="group" aria-label="四つの選択肢"></div>
+<div class="word-feedback" id="word-feedback" role="status" aria-live="polite" aria-atomic="true">ことばを選ぶか、「答えを見る」を押してください。</div>
+<div class="game-actions word-controls"><button type="button" class="button secondary" id="word-reveal">答えを見る</button><button type="button" class="button primary" id="word-next" disabled>次の問題へ</button><button type="button" class="button secondary" id="word-reset">最初から</button></div>
 </div><p class="demo-foot">体験用の数字とオリジナル問題のみを使用。入力・保存・サーバー送信・音声はありません。画面を閉じるとゲーム状態が消えます。</p>
 </div></div></section>
 
@@ -120,13 +149,81 @@ next.addEventListener("click",()=>{
  yes.hidden=no.hidden=true;next.disabled=true;
 });
 $("quiz-reset").addEventListener("click",()=>{qidx=0;score=0;quizRender()});quizRender();
-const tabs=[$("tab-bingo"),$("tab-quiz")],panels=[$("bingo"),$("quiz")];
+// オリジナルのことば探し。端末メモリの進行番号と選択のみ、個人採点・保存なし。
+const wordQuestions={
+ easy:[
+  {q:"雨の日、ぬれないように使うものは？",a:["時計","かさ","まな板","えんぴつ"],c:1,e:"かさは、雨から体を守る道具です。"},
+  {q:"ごはんを口へ運ぶ道具は？",a:["くつ","時計","はし","かさ"],c:2,e:"はしで食べ物をつかんで食べます。"},
+  {q:"首をあたためたいときに使うものは？",a:["マフラー","茶わん","長ぐつ","ほうき"],c:0,e:"マフラーを首に巻くとあたたかくなります。"},
+  {q:"郵便を送るため、封筒に貼るものは？",a:["ものさし","うちわ","歯ブラシ","切手（きって）"],c:3,e:"必要な郵便料金の切手を貼って送ります。"},
+  {q:"部屋の床をはく道具は？",a:["鍋（なべ）","ほうき","手鏡","くし"],c:1,e:"ほうきでほこりやごみを集めます。"},
+  {q:"朝、歯をみがく道具は？",a:["歯ブラシ","手袋","はさみ","おたま"],c:0,e:"歯ブラシで歯をみがきます。"}
+ ],
+ challenge:[
+  {q:"春、木に咲く花。花びらが風に舞うことで知られるのは？",a:["ひまわり","あさがお","桜（さくら）","たんぽぽ"],c:2,e:"桜は春の花として親しまれています。"},
+  {q:"夏に親しまれる丸い果物。緑の皮、中は赤い品種が多いのは？",a:["ぶどう","みかん","バナナ","すいか"],c:3,e:"すいかには赤い果肉の品種が多くあります。"},
+  {q:"木を切る工具で、金属の刃に細かい歯が並ぶものは？",a:["のこぎり","かなづち","ドライバー","ものさし"],c:0,e:"のこぎりは、細かい歯の刃で木などを切ります。"},
+  {q:"表に宛名、裏に文や絵を書き、封筒を使わず送れるものは？",a:["新聞紙","はがき","買い物袋","ふきん"],c:1,e:"はがきは宛名と文や絵を書いて郵便で送れます。"},
+  {q:"水で戻して、みそ汁にも使う海藻（かいそう）は？",a:["大根","豆腐","わかめ","ごぼう"],c:2,e:"わかめは海藻の一つで、みそ汁にも使います。"},
+  {q:"水を沸かし、注ぎ口からお湯を注ぐ道具は？",a:["まな板","おぼん","ざる","やかん"],c:3,e:"やかんで湯を沸かし、注ぎ口から注ぎます。"}
+ ]
+};
+let wordLevel="easy",wordIndex=0,wordAnswered=false,wordFinished=false;
+const wordOptions=$("word-options"),wordNext=$("word-next"),wordReveal=$("word-reveal"),wordReset=$("word-reset");
+const levelButtons={easy:$("word-easy"),challenge:$("word-challenge")};
+function renderWord(focus=false){
+ const qs=wordQuestions[wordLevel],q=qs[wordIndex];
+ wordAnswered=false;wordFinished=false;
+ $("word-count").textContent="第"+(wordIndex+1)+"問 / "+qs.length;
+ $("word-question").textContent=q.q;
+ $("word-feedback").textContent="ことばを選ぶか、「答えを見る」を押してください。";
+ wordOptions.hidden=false;wordOptions.replaceChildren();
+ q.a.forEach((label,i)=>{
+  const b=document.createElement("button");b.type="button";b.textContent=label;
+  b.addEventListener("click",()=>finishWord(i));wordOptions.appendChild(b);
+ });
+ wordReveal.disabled=false;wordNext.disabled=true;
+ wordNext.textContent=wordIndex===qs.length-1?"終了する":"次の問題へ";
+ for(const level of Object.keys(levelButtons))levelButtons[level].setAttribute("aria-pressed",String(level===wordLevel));
+ if(focus){$("word-question").focus({preventScroll:true});if(window.matchMedia("(max-width: 530px)").matches)$("word-count").parentElement.scrollIntoView({block:"start",behavior:"instant"})}
+}
+function finishWord(picked){
+ if(wordAnswered||wordFinished)return;
+ wordAnswered=true;
+ const q=wordQuestions[wordLevel][wordIndex],buttons=Array.from(wordOptions.children);
+ buttons.forEach((b,i)=>{
+  b.disabled=true;
+  if(i===q.c){b.textContent="答え："+q.a[i];b.classList.add("word-correct")}
+  else if(i===picked){b.textContent="選んだことば："+q.a[i];b.classList.add("word-chosen-incorrect")}
+ });
+ $("word-feedback").textContent=(picked===q.c?"そのとおり！ ":"答えは「"+q.a[q.c]+"」です。 ")+q.e;
+ wordReveal.disabled=true;wordNext.disabled=false;
+ // スタッフがキーボード操作を続けられるよう次ボタンへ。
+ wordNext.focus();
+}
+wordReveal.addEventListener("click",()=>finishWord(null));
+wordNext.addEventListener("click",()=>{
+ if(!wordAnswered||wordFinished)return;
+ if(wordIndex<wordQuestions[wordLevel].length-1){wordIndex++;renderWord(true);return}
+ wordFinished=true;
+ $("word-count").textContent="終了 / "+wordQuestions[wordLevel].length+"問";
+ $("word-question").textContent="おつかれさまでした！";
+ $("word-feedback").textContent="「最初から」や難しさを変えて、また楽しめます。";
+ wordOptions.hidden=true;wordOptions.replaceChildren();wordReveal.disabled=true;wordNext.disabled=true;wordReset.focus();
+});
+wordReset.addEventListener("click",()=>{wordIndex=0;renderWord(true)});
+for(const level of Object.keys(levelButtons))levelButtons[level].addEventListener("click",()=>{
+ if(wordLevel===level)return;
+ wordLevel=level;wordIndex=0;renderWord(true);
+});
+renderWord();
+const tabs=[$("tab-bingo"),$("tab-quiz"),$("tab-word")],panels=[$("bingo"),$("quiz"),$("word")];
 function selectTab(i,focus){
  tabs.forEach((t,n)=>{t.setAttribute("aria-selected",n===i?"true":"false");t.tabIndex=n===i?0:-1;panels[n].hidden=n!==i});
  if(focus)tabs[i].focus();
 }
 tabs.forEach((t,i)=>{t.addEventListener("click",()=>selectTab(i,false));t.addEventListener("keydown",e=>{
- if(["ArrowLeft","ArrowRight","Home","End"].includes(e.key)){e.preventDefault();selectTab(e.key==="Home"?0:e.key==="End"?1:1-i,true)}
+ if(["ArrowLeft","ArrowRight","Home","End"].includes(e.key)){e.preventDefault();selectTab(e.key==="Home"?0:e.key==="End"?tabs.length-1:e.key==="ArrowRight"?(i+1)%tabs.length:(i+tabs.length-1)%tabs.length,true)}
 })});
 const full=$("full"),shell=$("demo-shell");
 if(document.fullscreenEnabled&&shell.requestFullscreen){
